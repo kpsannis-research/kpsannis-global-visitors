@@ -3,12 +3,12 @@
   "propertyId": "326431794",
   "metric": "activeUsers",
   "period": "last_30_completed_days",
-  "updatedAt": "2026-12-05T11:57:24.108635+00:00",
+  "updatedAt": "2026-12-06T11:54:42.389078+00:00",
   "countries": [
     {
       "country": "Greece",
       "countryCode": "GR",
-      "visitors": 152
+      "visitors": 155
     },
     {
       "country": "United States",
@@ -18,7 +18,7 @@
     {
       "country": "India",
       "countryCode": "IN",
-      "visitors": 3
+      "visitors": 4
     },
     {
       "country": "Bulgaria",
