@@ -3,12 +3,12 @@
   "propertyId": "326431794",
   "metric": "activeUsers",
   "period": "last_30_completed_days",
-  "updatedAt": "2026-12-30T10:44:56.558553+00:00",
+  "updatedAt": "2026-12-31T10:54:53.721720+00:00",
   "countries": [
     {
       "country": "Greece",
       "countryCode": "GR",
-      "visitors": 96
+      "visitors": 95
     },
     {
       "country": "China",
@@ -53,6 +53,11 @@
     {
       "country": "Luxembourg",
       "countryCode": "LU",
+      "visitors": 1
+    },
+    {
+      "country": "Türkiye",
+      "countryCode": "TR",
       "visitors": 1
     },
     {
