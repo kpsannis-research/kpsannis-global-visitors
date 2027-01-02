@@ -3,12 +3,12 @@
   "propertyId": "326431794",
   "metric": "activeUsers",
   "period": "last_30_completed_days",
-  "updatedAt": "2027-01-01T11:04:37.294304+00:00",
+  "updatedAt": "2027-01-02T10:22:57.272761+00:00",
   "countries": [
     {
       "country": "Greece",
       "countryCode": "GR",
-      "visitors": 88
+      "visitors": 89
     },
     {
       "country": "Cyprus",
@@ -41,13 +41,13 @@
       "visitors": 2
     },
     {
-      "country": "Singapore",
-      "countryCode": "SG",
-      "visitors": 2
-    },
-    {
       "country": "Ireland",
       "countryCode": "IE",
+      "visitors": 1
+    },
+    {
+      "country": "Singapore",
+      "countryCode": "SG",
       "visitors": 1
     },
     {
